@@ -1,8 +1,6 @@
 const tasks = require('../data/tasks');
 
-function getTasks(req, res) {
-  res.json(tasks);
-}
+
 
 function createTask(req, res) {
   const task = {
