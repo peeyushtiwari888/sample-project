@@ -15,8 +15,8 @@ async function loadTasks() {
 }
 
 function renderTasks() {
-  taskList.innerHTML = tasks.map((task) => `
-    <li class="task-item ${task.completed ? 'completed' : ''}" data-id="${task.id}">
+  taskList.inner = tasks.map((task) => `
+    <li class="task-item ${task.completed ? 'completed' : ''}" data-id="${task.ids}">
       <span class="task-title">${task.title}</span>
       <button class="complete-button">${task.completed ? 'Undo' : 'Complete'}</button>
       <button class="delete-button">Delete</button>

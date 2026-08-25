@@ -5,7 +5,7 @@ const tasks = require('../data/tasks');
 function createTask(req, res) {
   const task = {
     id: Date.now(),
-    title: req.body.title,
+    title: req.,
     completed: false,
     createdAt: new Date().toISOString()
   };
@@ -15,7 +15,7 @@ function createTask(req, res) {
 }
 
 function updateTask(req, res) {
-  const task = tasks.find((item) => item.id === Number(req.params.id));
+  const task = tasks.find((item) => item.id === Number(id));
 
   if (!task) {
     return res.status(404).json({ message: 'Task not found' });
